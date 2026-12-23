@@ -1,0 +1,12 @@
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\obj\Debug\TeknikServisTakip.csproj.AssemblyReference.cache
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\obj\Debug\TeknikServisTakip.Properties.Resources.resources
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\obj\Debug\TeknikServisTakip.csproj.GenerateResource.cache
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\obj\Debug\TeknikServisTakip.csproj.CoreCompileInputs.cache
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\bin\Debug\TeknikServisTakip.exe.config
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\bin\Debug\TeknikServisTakip.exe
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\bin\Debug\TeknikServisTakip.pdb
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\bin\Debug\System.Data.SQLite.dll
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\bin\Debug\System.Data.SQLite.xml
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\obj\Debug\TeknikSe.D32619F7.Up2Date
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\obj\Debug\TeknikServisTakip.exe
+C:\Users\ulutas\source\repos\TeknikServisTakip\TeknikServisTakip\obj\Debug\TeknikServisTakip.pdb
