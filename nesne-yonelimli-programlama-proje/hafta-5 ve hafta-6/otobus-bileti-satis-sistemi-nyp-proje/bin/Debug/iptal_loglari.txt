@@ -1,0 +1,5 @@
+﻿[16.12.2026 01:45:37] İPTAL | BiletID: 1 | Yolcu: asdasfasf (25432645326) | Sefer: Istanbul ? Ankara | Koltuk: 21 | Tutar: 650,00 ₺
+[16.12.2026 01:45:41] İPTAL | BiletID: 2 | Yolcu: Ebubekir Eren Ulutaş (48676290776) | Sefer: Istanbul ? Ankara | Koltuk: 26 | Tutar: 520,00 ₺
+[16.12.2026 01:45:43] İPTAL | BiletID: 3 | Yolcu: Ebubekir Eren Ulutaş (48676290776) | Sefer: Istanbul ? Ankara | Koltuk: 27 | Tutar: 520,00 ₺
+[16.12.2026 01:50:54] İPTAL | BiletID: 5 | Yolcu: Ebubekir Eren Ulutaş (48676290776) | Sefer: Ankara ? Trabzon | Koltuk: 12 | Tutar: 700,00 ₺
+[29.12.2026 23:19:13] İPTAL | BiletID: 8 | Yolcu: Mehmet Aktan (74068162420) | Sefer: Bursa → Antalya | Koltuk: 10 | Ödenen: 500,00 ₺ | Kesinti: 125,00 ₺ | İade: 375,00 ₺ | Not: 1 saatten az - %25 kesintili

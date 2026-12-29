@@ -1,0 +1,9 @@
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\bin\Debug\otobus-bileti-satis-sistemi-nyp-proje.exe.config
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\bin\Debug\otobus-bileti-satis-sistemi-nyp-proje.exe
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\bin\Debug\otobus-bileti-satis-sistemi-nyp-proje.pdb
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\obj\Debug\otobus-bileti-satis-sistemi-nyp-proje.csproj.AssemblyReference.cache
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\obj\Debug\otobus_bileti_satis_sistemi_nyp_proje.Properties.Resources.resources
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\obj\Debug\otobus-bileti-satis-sistemi-nyp-proje.csproj.GenerateResource.cache
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\obj\Debug\otobus-bileti-satis-sistemi-nyp-proje.csproj.CoreCompileInputs.cache
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\obj\Debug\otobus-bileti-satis-sistemi-nyp-proje.exe
+C:\Users\ulutas\source\repos\otobus-bileti-satis-sistemi-nyp-proje\otobus-bileti-satis-sistemi-nyp-proje\obj\Debug\otobus-bileti-satis-sistemi-nyp-proje.pdb

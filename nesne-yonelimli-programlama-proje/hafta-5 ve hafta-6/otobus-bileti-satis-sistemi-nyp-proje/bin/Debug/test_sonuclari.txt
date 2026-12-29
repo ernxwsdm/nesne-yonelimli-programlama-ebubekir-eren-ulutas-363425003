@@ -1,0 +1,47 @@
+﻿============================================================
+OTOBÜS BİLETİ SATIŞ SİSTEMİ - OTOMATİK TEST RAPORU
+Çalıştırma Zamanı: 29.12.2026 23:57:07
+============================================================
+
+[T01] [GEÇTİ] (10 ms) Açılış / DB - Veritabanı hazırlama ve temel tabloların okunması
+      Detay: Bağlantı OK (Otobüs: 2, Sefer: 7)
+[T02] [GEÇTİ] (15 ms) Sefer CRUD - Yeni test seferi ekleme ve 40 boş koltuk oluşturma
+      Detay: SeferID=9 oluşturuldu (40/40 boş koltuk)
+[T03] [GEÇTİ] (2 ms) Sefer CRUD - Sefer taban fiyatını güncelleme (500 → 650 ₺)
+      Detay: Taban fiyat 650,00 ₺ olarak doğrulandı
+[T04] [GEÇTİ] (2 ms) Arama / Filtre - Parametreli güzergâh ve tarih filtresi (eşleşen + boş)
+      Detay: Eşleşen: 1 satır, olmayan şehir: 0 satır
+[T05] [GEÇTİ] (0 ms) İndirimli Bilet - Tam, Öğrenci (%20) ve Yaşlı (%30) FiyatHesapla()
+      Detay: Tam: 650,00 ₺ | Öğrenci: 520,00 ₺ | Yaşlı: 455,00 ₺
+[T06] [GEÇTİ] (38 ms) Dolu Koltuk - Bilet kurucusunda KoltukDoluException fırlatma
+      Detay: KoltukDoluException beklendiği gibi fırlatıldı
+[T07] [GEÇTİ] (0 ms) Doğrulama / TC - Eksik hane ve harf içeren T.C. reddi
+      Detay: Reddedildi (T.C. Kimlik Numarası tam olarak 11 haneli olmalıdır. / T.C. Kimlik Numarası yalnızca rakamlardan oluşmalıdır.)
+[T08] [GEÇTİ] (0 ms) Doğrulama / TC - Boş, 0 ile başlayan ve hatalı algoritmalı T.C. reddi
+      Detay: 3 geçersiz girdi de reddedildi
+[T09] [GEÇTİ] (0 ms) Doğrulama / TC - Algoritmaya uyan geçerli T.C. kabulü
+      Detay: 10000000146 ve 12345678950 doğrulandı
+[T10] [GEÇTİ] (7 ms) Satış & Doluluk - Öğrenci bileti satışı ve Doluluk (%) = 2,5 hesabı
+      Detay: Koltuk 10 satıldı (520,00 ₺), Doluluk: %2,5
+[T11] [GEÇTİ] (20 ms) Dolu Koltuk - DB üzerinden aynı koltuğa ikinci bilet satışının engellenmesi
+      Detay: DB dolu listesi {10} ile çift satış engellendi
+[T12] [GEÇTİ] (0 ms) Operatörler - Fiyat +, -, * operatörleri ve TopluTopla()
+      Detay: 520+520=1040 | 500*0.25=125 | 500-125=375 | Toplu=1625
+[T13] [GEÇTİ] (0 ms) Operatörler - Bilet + Bilet (aynı yolcu ve aynı sefer birleştirme)
+      Detay: Yolcu: Aynı Yolcu | Koltuk: 10, 11 | Tutar: 1040,00 ₺
+[T14] [GEÇTİ] (40 ms) Operatörler - Bilet + Bilet farklı TC ve farklı sefer reddi
+      Detay: Her iki geçersiz birleştirme de InvalidOperationException fırlattı
+[T15] [GEÇTİ] (0 ms) Bilet İptal - Kalkışa 1 saatten fazla kalan bilette tam iade
+      Detay: Kesinti: 0,00 ₺ | İade: 520,00 ₺
+[T16] [GEÇTİ] (0 ms) Bilet İptal - Kalkışa 1 saatten az kalan bilette %25 kesinti
+      Detay: Ödenen: 500,00 ₺ | Kesinti: 125,00 ₺ | İade: 375,00 ₺
+[T17] [GEÇTİ] (0 ms) Bilet İptal - Geçmiş tarihli seferin bilet iptalinin engellenmesi
+      Detay: Geçmiş sefer iptali reddedildi
+[T18] [GEÇTİ] (5 ms) Transaction / İptal - Transaction ile bilet iptali ve doluluğun %0,0'a dönmesi
+      Detay: BiletID=12 iptal, Koltuk 10 tekrar boş (%0,0)
+[T19] [GEÇTİ] (30 ms) IDisposable / Log - BiletIptalLogger yazma ve Dispose sonrası koruma
+      Detay: Dosyaya yazıldı, Dispose sonrası ObjectDisposedException yakalandı (dosya geri yüklendi)
+[T20] [GEÇTİ] (34 ms) Rapor & Hata - Sefer net gelir raporu (iptal hariç) ve SqlException testi
+      Detay: Aktif: 1, İptal: 1, Net Gelir: 650,00 ₺ | SqlException yakalandı
+
+ÖZET: 20/20 GEÇTİ | 0 KALDI | Toplam Süre: 203 ms
